@@ -1,8 +1,12 @@
+import { Navbar, Welcome, Dock } from "#components";
+
 function App() {
   return (
-    <>
-      <h2>Portfolio</h2>
-    </>
+    <main>
+      <Navbar />
+      <Welcome />
+      <Dock />
+    </main>
   );
 }
 
