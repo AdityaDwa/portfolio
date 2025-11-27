@@ -14,7 +14,6 @@ export default function Navbar() {
   useEffect(() => {
     const pollingTimer = setInterval(() => {
       setCurrentTime(dayjs().format("ddd MMM D hh:mm A"));
-      console.log("timeupdate");
     }, 1000);
 
     return () => clearInterval(pollingTimer);
